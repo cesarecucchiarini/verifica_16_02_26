@@ -1,0 +1,11 @@
+Output:
+Profondita media raggiunta: 170
+
+Numero di esplorazioni con profondita superiore a 100 metri: 4
+
+Le missioni con il punteggio più alto sono:
+	Profondita Sconosciuta (punteggio 10)
+	Mare Profondo (punteggio 10)
+
+Le missioni con il punteggio più basso sono:
+	Abisi Neri (punteggio 7)

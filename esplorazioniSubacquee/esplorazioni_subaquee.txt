@@ -1,0 +1,6 @@
+nome;esploratore;profondita;tempo;punteggio
+Missione Oceano;Giovanni Rossi;120;45;8
+Profondita Sconosciuta;Anna Verdi;200;90;10
+Abisi Neri;Marco Bianchi;80;60;7
+Esplorazione Blu;Luca Neri;150;70;9
+Mare Profondo;Sara Gialli;300;120;10
